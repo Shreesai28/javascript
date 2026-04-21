@@ -1,0 +1,138 @@
+=> js has 3 styles:inline,internal and external.
+1.INLINE JS : the code is written directly inside the html tag.
+ex:-<button onclick="alert('Hello!')">Click me</button>
+2.INTERNAL JS: code is written inside same HTML file using <script> tag
+ex:<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        function greet() {
+            alert("Hello!");
+        }
+    </script>
+</head>
+<body>
+    <button onclick="greet()">Click</button>
+</body>
+</html>
+3. EXTERNAL JS: code is written in a separate .js file
+ex:function greet() {
+    alert("Hello!");
+} 
+
+
+
+
+
+
+
+
+=>javascript is a high-level, frontend programming language, interpreted programming language which is used to make pages more interactive.
+=>it runs in browser allowing to manipulate html,css and responds to user actions, connect to APIs
+=> basics of js: VARIABLES- stores values(var,let and const)
+                 DATATYPES- (primitive ; the ones which r immuatble and can contain only signle values  and non-primitive ; the ones which containe multiple values and mutable)
+                 ex:- ;let x= "hello" , let x = {"shree,"sai","alice"}
+                FUNCTIONS-reusable blocks of codes ex: const multiply = function(a, b) {
+  return a * b;
+};
+=> OPERATORS:
+Arithmetic: +, -, *, /, %, **
+
+Assignment: =, +=, -=, *=, /=
+
+Comparison: ==, ===, !=, !==, <, >, <=, >=
+
+Logical: &&, ||, !
+
+String Concatenation: "Hello " + "World"
+
+Ternary Operator:let age = 18;
+let status = (age >= 18) ? "Adult" : "Minor";
+------------------------------------------------------------------------
+#other cpore concepts:
+1.control flow; if,else, console.log,while,
+ex;- if (score > 50) {
+  console.log("Pass");
+} else {
+  console.log("Fail");
+}
+*note: console,log is a developers "debugging tool" userinterface cant see and aslo it do not appear on the webpage
+2.Events
+JavaScript listens for user actions (click, input, hover).
+Example:
+javascript
+document.getElementById("btn").addEventListener("click", () => {
+  alert("Button clicked!");
+});
+3.DOM Manipulation(document obj models)
+Change HTML/CSS dynamically.
+Example:
+javascript
+document.getElementById("title").style.color = "blue";
+----------------------------------------------------------------
+#addEventListener: It listens for a specific event (like click, mouseover, keydown).
+When that event happens, it runs the function you attach., its used for multiple actions.
+#onclick: lets javascript code ru  when user clicks on a button
+-------------------------------------------------------------------
+#types of javascript:- 1. INLINE (which should be never used its suitable for short projects but creates confusion and messes evrything if used in lare projects)nline JavaScript = code written inside the HTML tag itself.
+Example:<button onclick="alert('Hello!')">Click Me</button>
+2.Internal JavaScript
+Written inside a <script> block within the same HTML file.
+Example:
+html
+<script>
+  function showMessage() {
+    alert("Internal JS!");
+  }
+</script>
+<button onclick="showMessage()">Click Me</button>
+3.External JavaScript
+Written in a separate .js file and linked to the HTML using <script src="file.js"></script>.
+Example:
+html
+<!-- HTML -->
+<button id="btnDom">Click Me</button>
+<script src="script.js"></script>
+js
+// script.js
+document.getElementById("btnDom").addEventListener("click", function() {
+  alert("External JS!");
+});
+---------------------------------------------------------------------------------------
+
+#other core concepts of JS :
+1.DOM manipulation: (document object models) ex <p id="msg">Original text</p>
+<script>
+  document.getElementById("msg").innerText = "Changed text!";
+</script>
+also .style.color is used and all
+2.event handling: user actions(click,hover) handle with onclick and addEventListener. 
+<button id="btnDom">Click Me</button>
+<script>
+  document.getElementById("btnDom").addEventListener("click", function() {
+    alert("Button clicked!");
+  });
+</script>
+
+3.Array: ordered collections of values.
+ex: let fruits = ["apple","banan","litchi"]
+console.log(fruits[1]);
+4.objects: key-value pairs (like adictiuonary)
+ex: let student = [name: priya , age: 22, course: bioinformatics]
+console.log(student.name)
+5. loops: repeat actions
+ex: let fruits =["apple",banana","cherry"]
+for (let i = o;i<fruits,length;i++){
+    console.log(fruitss[i]);
+}
+i++ is the iteration i = i+1
+6. conditions: decision making with if,else,elseif
+ex;let marks = 75;
+if (marks >= 90) {
+  console.log("Grade A");
+} else if (marks >= 75) {
+  console.log("Grade B");
+} else {
+  console.log("Grade C");
+}
+

@@ -1,0 +1,107 @@
+<!--  structure is html, clothing is css , the muscle flesh brains is javascript. html is the skeleton of the webpage, css is the design and javascript is the function of the webpage. html is used to create the structure of the webpage, css is used to style the webpage and javascript is used to add interactivity to the webpage. in this file we will learn about javascript and how to use it in our webpage. we will learn about how to add javascript to our webpage, how to use javascript to change the content of our webpage, how to use javascript to change the style of our webpage and how to use javascript to add interactivity to our webpage. inner text to show some message , and inner html returns full html content alongn with text and allows more control
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src = "https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class ="bg-yellow-900 text-white p-6">
+        <!-- onclick is function how button will behave --  --> 
+    <!-- <button type onclick="alert('Hello World!')"class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Click Me!</button>
+    <h1 id="title">hello</h1>
+    <button onclick = "document.getElementById('title').innerText = 'button clicked'"class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded">Click me!</button>
+
+    <h1 id="title1">hello</h1>
+    <button onclick =  "document.getElementById('title1').innerText = 'button clicked'" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded">Click me!</button>
+
+    <h1 id="title2">hello</h1>
+    <button onclick = "changeText1()" class="bg-pink-500 hover:bg-pink-700 text-white font-bold py-2 px-4 rounded">Click me!</button>
+    <script>
+        function changeText1(){
+            document.getElementById("title2").innerText = "button clicked!";
+        }
+    </script>
+    <button id = "btn"> click me!</button>
+    <script>
+        let btn = document.getElementById("btn"); // fetching the button here
+        btn.addEventListener("click", function(){ // adding event listener to the button
+            alert("button was clicked!"); // alerting the message when button is clicked
+        })
+    </script>
+<p id = "demo">text</p>
+<!--  #here we r launching inner html ,has to be in double codes even when launching tags-->
+  <script>
+    document.getElementById('demo').innerHTML = "hello javascripts!";
+    document.getElementById('demo').innerHTML = "creating a list"
+</script>
+<p id = "demo1"> <b> "this is a list</b></p>
+<script>
+    document.getElementById('demo1').innerHTML =
+     "<ul>" +
+     "<li>item 1</li>" +
+     "<li>item 2</li>" +
+     "<li>item 3</li></ul>";
+</script>
+<p id = "demo2"> <b> "original text"</b></p>
+<button onclick = "changeText2()"class ="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">Click me!</button>
+<script>
+    function changeText2(){
+        document.getElementById('demo2').innerHTML = "<i>spaghetti</i>";
+        document.getElementById('demo2').innerHTML += "<br><a href='https://www.google.com' target='_blank'>google</a>";
+        document.getElementById('demo2').innerHTML += "<br><img src='sti1.jpg' alt='fun' width='400' height='300'>";
+    }
+</script>
+<button onclick ="addItem()" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded">add item</button>
+<div id = "container" class = "mt-4 p-4 bg-gray-800 rounded"></div>
+<script>
+    function addItem() {
+        let p = document.createElement("p"); // creating a new paragraph element
+        p.innerText = "this is a new item"; // setting the text of the paragraph
+        document.getElementById("container").appendChild(p); // adding one more item to the container div means the existing one each time button is clicked.
+    }
+</script>
+
+    </body>
+
+</html>
+ <!-- no alert -->
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Button Example</title>
+  <style>
+    .normal {
+      color: black;
+      font-size: 16px;
+    }
+    .highlight {
+      color: red;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Button -->
+  <button id="btnDom">Click Me</button>
+
+  <!-- Paragraph -->
+  <p id="msg" class="normal">Original text here</p>
+
+  <script>
+    // Step 1: Find the button
+    const btn = document.getElementById("btnDom");
+
+    // Step 2: Add click event
+    btn.addEventListener("click", function() {
+      // Change text
+      document.getElementById("msg").innerText = "Text changed by DOM manipulation!";
+      
+      // Change style
+      document.getElementById("msg").className = "highlight";
+    });
+  </script>
+
+</body>
+</html>
